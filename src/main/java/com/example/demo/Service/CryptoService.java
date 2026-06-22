@@ -12,7 +12,7 @@ import java.util.List;
 @Service
 public class CryptoService {
 
-    private final String API_URL = "https://api.coingecko.com/api/v3/simple/price?ids=%s&vs_currencies=usd&include_24hr_change=true";
+    private final String API_URL = "You API";
 
     public List<CryptoCoin> getCryptoPrices(List<String> coins) {
         String ids = String.join(",", coins);
